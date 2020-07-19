@@ -1,0 +1,1 @@
+Screenshot con la organización del paquete y breve descripción de cada uno de los directorios
