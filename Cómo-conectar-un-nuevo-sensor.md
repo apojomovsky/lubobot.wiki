@@ -1,0 +1,1 @@
+Se explica como conectar un sensor al microcontrolador STM32
