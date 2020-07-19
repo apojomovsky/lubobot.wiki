@@ -4,12 +4,20 @@
 
 Inspirado en el diseño del popular [Turtlebot 2](http://wiki.ros.org/Robots/TurtleBot), LuboBot ofrece un set de características similares con la ventaja de ser fácilmente manufacturado con herramientas de uso doméstico y piezas disponibles en el mercado local sudamericano.
 
-[[https://github.com/apojomovsky/memoria-trabajo-final-cese/blob/master/Figures/lubobot.png|width=300px]]
+[[https://github.com/apojomovsky/memoria-trabajo-final-cese/blob/master/Figures/lubobot.png|width=200px]]
 
-### Descripción de la plataforma
+### Documentos
+* [Vista rápida del robot LuboBot](https://github.com/apojomovsky/lubobot/wiki/Vista-rápida-del-robot-LuboBot)
+
+### Paquetes
+* [lubobot_msgs](https://github.com/apojomovsky/lubobot/tree/master/lubobot_msgs)
+* [lubobot_drivers](https://github.com/apojomovsky/lubobot/tree/master/lubobot)
+* [lubobot_visualization](https://github.com/apojomovsky/lubobot/tree/master/lubobot)
+* [firmware](https://github.com/apojomovsky/lubobot/tree/master/firmware)
+
 
 ### Tutoriales
-Construir un Lubobot
-Compilación y carga de firmware en el microcontrolador
-Compilación de imagen de Docker para ROS
-Compilación y ejecución del paquete LuboBot para ROS
+* [Construir un LuboBot](https://github.com/apojomovsky/lubobot/wiki/Construir-un-LuboBot)
+* [Compilación de firmware y carga en el microcontrolador](https://github.com/apojomovsky/lubobot/wiki/Compilación-de-firmware-y-carga-en-el-microcontrolador)
+* [Compilación de imagen de Docker para entorno de desarrollo en ROS](https://github.com/apojomovsky/lubobot/wiki/Compilación-de-imagen-de-Docker-para-entorno-de-desarrollo-en-ROS)
+* [Compilación y ejecución del paquete LuboBot para ROS](https://github.com/apojomovsky/lubobot/wiki/Compilación-y-ejecución-del-paquete-LuboBot-para-ROS)
