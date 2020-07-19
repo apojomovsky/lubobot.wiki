@@ -1,0 +1,1 @@
+Como visualizar el robot en RViz
