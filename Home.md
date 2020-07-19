@@ -4,8 +4,6 @@
 
 Inspirado en el diseño del popular [Turtlebot 2](http://wiki.ros.org/Robots/TurtleBot), LuboBot ofrece un set de características similares con la ventaja de ser fácilmente manufacturado con herramientas de uso doméstico y piezas disponibles en el mercado local sudamericano.
 
-[[https://github.com/apojomovsky/memoria-trabajo-final-cese/blob/master/Figures/lubobot.png|width=200px]]
-
 ### Documentos
 * [Vista rápida del robot LuboBot](https://github.com/apojomovsky/lubobot/wiki/Vista-rápida-del-robot-LuboBot)
 * [iRobot Open Interface](https://github.com/apojomovsky/lubobot/wiki/iRobot-Open-Interface)
