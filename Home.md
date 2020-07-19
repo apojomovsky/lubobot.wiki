@@ -8,6 +8,7 @@ Inspirado en el diseño del popular [Turtlebot 2](http://wiki.ros.org/Robots/Tur
 
 ### Documentos
 * [Vista rápida del robot LuboBot](https://github.com/apojomovsky/lubobot/wiki/Vista-rápida-del-robot-LuboBot)
+* [iRobot Open Interface](https://github.com/apojomovsky/lubobot/wiki/iRobot-Open-Interface)
 
 ### Paquetes
 * [lubobot_msgs](https://github.com/apojomovsky/lubobot/tree/master/lubobot_msgs)
@@ -17,7 +18,7 @@ Inspirado en el diseño del popular [Turtlebot 2](http://wiki.ros.org/Robots/Tur
 
 
 ### Tutoriales
-* [Construir un LuboBot](https://github.com/apojomovsky/lubobot/wiki/Construir-un-LuboBot)
+* [Construcción de un LuboBot](https://github.com/apojomovsky/lubobot/wiki/Construccion-de-un-LuboBot)
 * [Compilación de firmware y carga en el microcontrolador](https://github.com/apojomovsky/lubobot/wiki/Compilación-de-firmware-y-carga-en-el-microcontrolador)
 * [Compilación de imagen de Docker para entorno de desarrollo en ROS](https://github.com/apojomovsky/lubobot/wiki/Compilación-de-imagen-de-Docker-para-entorno-de-desarrollo-en-ROS)
 * [Compilación y ejecución del paquete LuboBot para ROS](https://github.com/apojomovsky/lubobot/wiki/Compilación-y-ejecución-del-paquete-LuboBot-para-ROS)
